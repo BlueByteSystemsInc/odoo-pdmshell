@@ -1,5 +1,7 @@
 # SOLIDWORKS PDM Connector
 
+PDMShell supports MCP with Claude and ChatGPT. Administrators can download PDMShell from [pdmshell.com](https://pdmshell.com/); deploy the vault add-in for Explorer users.
+
 An Odoo 19 companion and app listing for the PDMShell Odoo connector for
 SOLIDWORKS PDM Professional. Synchronization runs in PDMShell on Windows.
 This module supplies setup guidance and shortcuts to Odoo products and BOMs.

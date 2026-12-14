@@ -5,7 +5,9 @@
             <div class="container py-3">
                 <p class="text-uppercase text-muted">PDMShell &#183; SOLIDWORKS PDM Professional</p>
                 <h1>SOLIDWORKS PDM Connector</h1>
-                <p class="lead">Bring your vault's product data and bills of materials into Odoo.</p>
+                <p class="lead">Sync PDM products and BOMs with Odoo.</p>
+                <p>PDMShell supports MCP with Claude and ChatGPT.</p>
+                <p>Administrators: install PDMShell from <a href="https://pdmshell.com/">pdmshell.com</a>. Deploy the vault add-in for Explorer users.</p>
                 <div class="alert alert-info">Synchronization runs in PDMShell on Windows. This Odoo companion provides setup guidance and access to existing engineering records.</div>
                 <div class="d-flex flex-wrap gap-2 my-4">
                     <button type="button" class="btn btn-primary" t-on-click="openProducts">Open products</button>
