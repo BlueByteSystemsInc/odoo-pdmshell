@@ -1,0 +1,76 @@
+<section class="container py-5">
+    <div class="p-4 rounded" style="background-color: #16324f; color: #ffffff;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;"><img src="bluebyte-mark.png" width="72" height="72" alt="Blue Byte Systems logo"/><span style="color: #ffffff; font-size: 20px; font-weight: 600;">Blue Byte Systems Inc.</span></div>
+        <p style="color: #ffffff;">PDMShell · SOLIDWORKS PDM Professional</p>
+        <h1 style="color: #ffffff;">SOLIDWORKS PDM Connector</h1>
+        <p class="lead" style="color: #ffffff;">Connect your engineering vault to Odoo. Review product and BOM changes before you sync.</p>
+    </div>
+    <div class="row py-4">
+        <div class="col-md-6">
+            <h2>From your PDM vault to Odoo</h2>
+            <ul>
+                <li>Create products and update mapped PDM properties.</li>
+                <li>Push product thumbnails and bills of materials.</li>
+                <li>Pull mapped Odoo properties into PDM data cards.</li>
+                <li>Review additions and changes before applying them.</li>
+                <li>Use Odoo-generated references with a writable PDM variable when Odoo numbering is configured.</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <h2>Inside this Odoo companion</h2>
+            <p>A setup guide and shortcuts to existing products and bills of materials, using your Odoo permissions.</p>
+            <p>Synchronization runs in the separately installed PDMShell Windows application. This module does not connect to the vault, store API keys or execute synchronization.</p>
+            <p>The companion is free of charge. The PDMShell Odoo command is listed in its Free tier; other PDMShell features and third-party products have their own licensing terms.</p>
+        </div>
+    </div>
+    <h2>Review changes before they reach your ERP</h2>
+    <p>Compare PDM and Odoo values side by side. Choose which items to include, then select the synchronization direction.</p>
+    <img src="preview_screenshot.png" class="img-fluid d-block mx-auto my-4" width="1100" height="480" alt="PDMShell Odoo preview with a sample assembly, mapped properties and proposed changes"/>
+    <p>Documentation screenshots show PDMShell on Windows with sample settings and data. They illustrate the external connector, not the Odoo companion.</p>
+    <div class="py-4">
+        <h2>Connect your vault</h2>
+        <p>Configure the server, test the connection and save shared settings to the vault. Each Windows user and computer supplies its own API key.</p>
+        <img src="connection.png" class="img-fluid d-block mx-auto" width="880" height="660" alt="PDMShell Odoo connection settings with server URL, API key and database fields"/>
+    </div>
+    <div class="py-4">
+        <h2>Match products and configurations</h2>
+        <p>Match products using their Internal Reference. Configure item sources and PDM configuration variants, then map the properties your team needs.</p>
+        <img src="items-properties.png" class="img-fluid d-block mx-auto" width="880" height="660" alt="PDMShell item matching and configuration variant settings"/>
+    </div>
+    <div class="py-4">
+        <h2>Choose the BOM you want to publish</h2>
+        <p>Use a complete, indented PDM BOM layout and choose the configuration and Odoo BOM type. Filter drawings, virtual components, cut-list items or other excluded rows as appropriate.</p>
+        <img src="bom-defaults.png" class="img-fluid d-block mx-auto" width="880" height="960" alt="PDMShell BOM layout, configuration, component filters and Odoo BOM type settings"/>
+    </div>
+    <h2>Add the Odoo vault script</h2>
+<p>Follow the current PDMShell template workflow shown below. The screenshots use a sandbox vault.</p>
+<div class="py-4"><h3>1. Open the script library</h3><p>On the administrator’s machine, log in to your vault in PDMShell, then click <strong>Download PDMShell.com scripts</strong>.</p><img src="vault-script-1.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 1: Open the script library"/></div>
+<div class="py-4"><h3>2. Find the Odoo template</h3><p>The script library lists available templates. Find <strong>Odoo / Sync (vault script)</strong>, or use Search.</p><img src="vault-script-2.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 2: Find the Odoo template"/></div>
+<div class="py-4"><h3>3. Use the template</h3><p>Select <strong>Odoo / Sync (vault script)</strong> and click <strong>Use template</strong>. This opens a new script with its configuration for you to review and save.</p><img src="vault-script-3.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 3: Use the template"/></div>
+<div class="py-4"><h3>4. Review the imported workflow</h3><p>The editor opens the <strong>Synchronize with Odoo</strong> action and its script settings. Review these before saving the vault script.</p><img src="vault-script-4.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 4: Review the imported workflow"/></div>
+<div class="py-4"><h3>5. Name and enable the script</h3><p>Under <strong>Script settings → General</strong>, choose a meaningful script name and select <strong>Enable this script</strong>. The sample name ends in “Sync 2”; your name may differ.</p><img src="vault-script-5.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 5: Name and enable the script"/></div>
+<div class="py-4"><h3>6. Add the Explorer menu</h3><p>Under <strong>Triggers</strong>, enable <strong>Show in the PDM menu</strong>. Use the template’s menu path for <strong>Odoo → Sync</strong>. This is separate from the script name.</p><img src="vault-script-6.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 6: Add the Explorer menu"/></div>
+<div class="py-4"><h3>7. Set access</h3><p>Under <strong>Access</strong>, select the permitted users or groups for your vault. The screenshot shows no selections; configure access for your team before saving.</p><img src="vault-script-7.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 7: Set access"/></div>
+<div class="py-4"><h3>8. Review synchronization parameters</h3><p>Select <strong>Synchronize with Odoo</strong>. Keep <code>filePath</code> as <code>$localPath</code> for the selected file, <code>sync</code> as <code>all</code>, <code>direction</code> as <code>push</code>, and <code>preview</code> checked. Set <code>layout</code> to your actual PDM BOM layout; the example uses <code>BOM</code>. Configure the Odoo connection and property mappings before running.</p><img src="vault-script-8.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 8: Review synchronization parameters"/></div>
+<div class="py-4"><h3>9. Save and test with a file</h3><p>Save the vault script. To test in PDMShell, open the Run menu and choose <strong>Run (Browse to File(s))</strong>, or select an appropriate recent file. To run from PDM Explorer, restart Explorer to refresh the menu, select a vault file and choose <strong>Odoo → Sync</strong>.</p><img src="vault-script-9.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 9: Save and test with a file"/></div>
+<div class="py-4"><h3>10. Review before synchronizing</h3><p>The Odoo preview displays the selected assembly and eligible BOM children. Review checked rows, mapped values and the synchronization direction. Opening or refreshing the preview writes no changes. Click <strong>Sync to Odoo</strong> only when ready.</p><img src="vault-script-10.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="Step 10: Review before synchronizing"/></div>
+    <div class="py-4"><h3>11. Run from the right-click menu</h3><p>After saving the enabled vault script and configuring access, restart PDM Explorer to refresh its menus. Right-click a selected file in your PDM vault, open the <strong>Odoo</strong> submenu and choose <strong>Sync</strong> to open the synchronization preview.</p><img src="vault-script-context-menu.png" class="img-fluid d-block mx-auto" style="max-width: 100%; height: auto;" alt="PDM Explorer right-click menu with the Odoo submenu highlighted"/></div>
+<h2>Requirements</h2>
+    <ul>
+        <li>Administrator setup: PDMShell on Windows with SOLIDWORKS PDM Professional. Explorer users: the PDMShell vault add-in deployed to the vault.</li>
+        <li>Odoo 19 or later with JSON-2 external API access and appropriate permissions.</li>
+        <li>This companion targets Odoo 19 on Odoo.sh or on-premise and depends on Manufacturing.</li>
+        <li>A complete PDM BOM layout for BOM synchronization. Additional components may be required for specific thumbnail sources or Toolbox filtering.</li>
+    </ul>
+    <h2>Getting started</h2><p>The administrator deploys the add-in to the target vault using <strong>Settings → Vault add-in</strong> (or the installer’s add-in step), with a PDM account that has <strong>Edit add-ins</strong> permission. This deploys it for the vault’s users. Restart affected PDM applications afterward.</p><p>The Odoo companion is optional. PDMShell synchronization does not require this module. If installed, the companion provides setup guidance and shortcuts; its menu is available to Manufacturing users.</p>
+    <ol>
+
+        <li>An administrator installs PDMShell on their Windows machine and logs in to the vault to configure the connector and vault script. Deploy the PDMShell vault add-in for all users who will run the script from PDM Explorer; those users do not need the PDMShell desktop application.</li>
+        <li>Open Settings → Connectors → Configure Odoo. Test the connection, configure mappings and save to the vault.</li>
+        <li>Preview a sample assembly, review the changes and synchronize with a test database.</li>
+    </ol>
+    <p><a href="mailto:support@bluebytesystemsinc.zohodesk.com?subject=PDMShell%20Odoo%20installation">Get PDMShell installation instructions</a></p>
+    <h2>Supported scope</h2>
+    <p>Pull updates mapped properties; it does not import Odoo BOM relationships or create vault files. CAD attachment export is not supported by the documented connector. The companion lists all accessible products and BOMs, not only synchronized records.</p>
+    <p>Review a complete source BOM before pushing: omitted children may be removed from the corresponding Odoo BOM. Unchecked preview items preserve their existing BOM lines.</p>
+</section>
