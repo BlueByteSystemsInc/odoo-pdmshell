@@ -3,7 +3,7 @@
     <t t-name="pdmshell_bridge.Companion">
         <div class="h-100 overflow-auto bg-light p-4">
             <div class="container py-3">
-                <p class="text-uppercase text-muted">PDMShell · SOLIDWORKS PDM Professional</p>
+                <p class="text-uppercase text-muted">PDMShell &#183; SOLIDWORKS PDM Professional</p>
                 <h1>SOLIDWORKS PDM Connector</h1>
                 <p class="lead">Bring your vault's product data and bills of materials into Odoo.</p>
                 <div class="alert alert-info">Synchronization runs in PDMShell on Windows. This Odoo companion provides setup guidance and access to existing engineering records.</div>
