@@ -11,23 +11,23 @@ developer mode and update the Apps list. Install **SOLIDWORKS PDM Connector**.
 This companion is optional for PDMShell synchronization. The module depends on Manufacturing and exposes its menu to Manufacturing users; this is not a blanket access requirement for PDMShell users.
 
 An administrator installs PDMShell on their Windows machine using the [installation guide](https://pdmshell.com/src/howtoinstall.html). Deploy the PDMShell vault add-in for all Explorer users; they do not need the desktop application.
-Log in to your vault and configure Odoo under Settings → Connectors.
+Log in to your vault and configure Odoo under Settings -> Connectors.
 See the [connector guide](https://pdmshell.com/src/ODOO.html).
 
 ## Add the vault script
 
-1. **Open the script library.** On the administrator’s machine, log in to your vault in PDMShell, then click Download PDMShell.com scripts.
+1. **Open the script library.** On the administrator's machine, log in to your vault in PDMShell, then click Download PDMShell.com scripts.
 2. **Find the Odoo template.** The script library lists available templates. Find Odoo / Sync (vault script), or use Search.
 3. **Use the template.** Select Odoo / Sync (vault script) and click Use template. This opens a new script with its configuration for you to review and save.
 4. **Review the imported workflow.** The editor opens the Synchronize with Odoo action and its script settings. Review these before saving the vault script.
-5. **Name and enable the script.** Under Script settings → General, choose a meaningful script name and select Enable this script. The sample name ends in “Sync 2”; your name may differ.
-6. **Add the Explorer menu.** Under Triggers, enable Show in the PDM menu. Use the template’s menu path for Odoo → Sync. This is separate from the script name.
+5. **Name and enable the script.** Under Script settings -> General, choose a meaningful script name and select Enable this script. The sample name ends in "Sync 2"; your name may differ.
+6. **Add the Explorer menu.** Under Triggers, enable Show in the PDM menu. Use the template's menu path for Odoo -> Sync. This is separate from the script name.
 7. **Set access.** Under Access, select the permitted users or groups for your vault. The screenshot shows no selections; configure access for your team before saving.
 8. **Review synchronization parameters.** Select Synchronize with Odoo. Keep filePath as $localPath for the selected file, sync as all, direction as push, and preview checked. Set layout to your actual PDM BOM layout; the example uses BOM. Configure the Odoo connection and property mappings before running.
-9. **Save and test with a file.** Save the vault script. To test in PDMShell, open the Run menu and choose Run (Browse to File(s)), or select an appropriate recent file. To run from PDM Explorer, restart Explorer to refresh the menu, select a vault file and choose Odoo → Sync.
+9. **Save and test with a file.** Save the vault script. To test in PDMShell, open the Run menu and choose Run (Browse to File(s)), or select an appropriate recent file. To run from PDM Explorer, restart Explorer to refresh the menu, select a vault file and choose Odoo -> Sync.
 10. **Review before synchronizing.** The Odoo preview displays the selected assembly and eligible BOM children. Review checked rows, mapped values and the synchronization direction. Opening or refreshing the preview writes no changes. Click Sync to Odoo only when ready.
 
-Once setup is complete, right-click a selected file in PDM Explorer and choose **Odoo → Sync** to open the preview. The script must be enabled and access configured; restart Explorer if the menu has not refreshed.
+Once setup is complete, right-click a selected file in PDM Explorer and choose **Odoo -> Sync** to open the preview. The script must be enabled and access configured; restart Explorer if the menu has not refreshed.
 
 ## Requirements and scope
 
